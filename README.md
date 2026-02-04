@@ -12,6 +12,8 @@ This repository is a monorepo that demonstrates and compares different **global 
 
 The goal of this project is to help developers understand trade-offs, patterns, and real-world usage of various global state management approaches by running isolated examples side by side.
 
+[Step-by-Step Guide to Implement Global State Management Strategy in ReactJs.](https://www.sevensquaretech.com/reactjs-global-state-management-strategy-github-code/)
+
 ## 🗂 Repository Structure
 
 ```
